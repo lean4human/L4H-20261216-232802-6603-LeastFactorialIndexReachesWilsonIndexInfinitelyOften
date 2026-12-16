@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-232802-6603-LeastFactorialIndexReachesWilsonIndexInfinitelyOften",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "7052700a118e32c6c4250773f8fa2de0794fb8292ba61a3456b28474ba3cd48f",
+      "source": {
+        "revision": "fc229338a286be7002f21f24151854fdbe162ed6",
+        "path": "README.md",
+        "sha256": "755679fafdd5655df3d5b5d13d9e7b2a4f6eff90f308777bdb9ec1e8f2198dd7",
+        "authors": [
+          "G. E. Hardy",
+          "M. V. Subbarao"
+        ],
+        "locator": "Hardy and Subbarao, Section 3, “Some Open Problems,” Problem G, printed page 557, the first clause of the second sentence, on infinitely many primes attaining the Wilson index.",
+        "prior_credit": "Hardy and Subbarao recorded this expectation after discussions with Paul Erdős. Thomas F. Bloom’s Erdős Problems presents it as the first question of Problem 1072."
+      },
+      "reading": {
+        "en": {
+          "statement": "Are there infinitely many primes $p$ for which $f(p)=p-1$?",
+          "title": "The least factorial index reaches the Wilson index for infinitely many primes",
+          "value": "This fixes the infinitude question for primes whose first factorial congruent to minus one occurs at the index guaranteed by Wilson’s theorem."
+        },
+        "zh": {
+          "statement": "是否存在无穷多个素数 $p$ 满足 $f(p)=p-1$？",
+          "title": "最小阶乘下标是否对无穷多个素数等于威尔逊下标",
+          "value": "这条命题询问是否有无穷多个素数，使得阶乘模该素数首次等于负一的位置恰好是威尔逊定理保证的下标。"
+        }
+      }
+    }
+  }
 }
